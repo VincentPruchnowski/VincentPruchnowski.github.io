@@ -139,9 +139,9 @@ svg {
 
 .projectImgTop {
     background-image: url(/assets/img/blob.svg);
-    background-size: 30%;
+    background-size: auto 85%;
     background-repeat: no-repeat;
-    background-position: top left;
+    background-position: left 3% center;
 }
 
 

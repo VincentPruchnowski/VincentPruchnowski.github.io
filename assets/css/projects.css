@@ -1,21 +1,5 @@
-.project-container p {
-    font-weight: bolder;
-}
-
-h3 {
-    font-family: 'Ubuntu', sans-serif;
-    color: rgb(202, 141, 29);
-}
-
-.projectsUn h2 {
-    color: rgb(56, 56, 56);
-    text-align: center;
-    padding-top: 5%;
-    font-family: 'Noto Sans', sans-serif;
-    font-size: 1.7rem;
-    padding-bottom: 3%;
-}
-
+/* ===== PROJECT SECTION TITLES ===== */
+.projectsUn h2,
 .projectsDeux h2 {
     color: rgb(56, 56, 56);
     text-align: center;
@@ -24,33 +8,12 @@ h3 {
     padding-bottom: 3%;
 }
 
-/* PROJETS */
-
-.projects-containerDeux a {
-    color: black;
-    font-family: 'Poppins', sans-serif;
-    text-decoration: none;
+.projectsUn h2 {
+    padding-top: 5%;
 }
 
-.projects-containerDeux a:hover {
-    color: orange;
-}
 
-.projects-container a:hover {
-    color: orange;
-}
-
-.projects-container a {
-    color: black;
-    font-family: 'Poppins', sans-serif;
-    text-decoration: none;
-}
-
-.project-pic {
-    width: 65%;
-    height: 60%;
-}
-
+/* ===== CARD CONTAINERS (centered, 3 per row on desktop) ===== */
 .projects-container,
 .projects-containerDeux {
     display: flex;
@@ -60,15 +23,11 @@ h3 {
     margin: 0 auto 3%;
 }
 
+
+/* ===== CARDS ===== */
 .project-container {
     text-align: center;
-    width: 21.875rem;
     padding: 1rem;
-}
-
-.project-container p {
-    padding: 0.4rem;
-    font-family: 'Noto Sans', sans-serif;
 }
 
 .project-card {
@@ -81,74 +40,49 @@ h3 {
     height: 15rem;
 }
 
+.project-pic {
+    width: 65%;
+    height: 60%;
+}
 
-/* ALL RESPONSIVE */
-
-/* 
-  ##Device = Most of the Smartphones Mobiles (Portrait)
-  ##Screen = B/w 320px to 480px
-*/
-@media (min-width: 320px) and (max-width: 480px) {
-.projects-container {
-        display: flex;
-        flex-direction: column;
-    }
-    
-.projects-containerDeux {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin-bottom: 3%;
-        margin: auto;
-        width: fit-content;
-        flex-direction: column;
-    }
-
-.projectsUn h2 {
-        color: rgb(56, 56, 56);
-        text-align: center;
-        padding-top: 5%;
-        font-family: 'Noto Sans', sans-serif;
-        font-size: 1.7rem;
-        padding-bottom: 3%;
-        margin-left: 30px;
-    }
-
-.projectsDeux h2 {
-        color: rgb(56, 56, 56);
-        text-align: center;
-        font-family: 'Noto Sans', sans-serif;
-        font-size: 1.7rem;
-        padding-bottom: 3%;
-        margin-left: 30px;
-    }
+h3 {
+    font-family: 'Ubuntu', sans-serif;
+    color: rgb(202, 141, 29);
+}
 
 .project-container p {
-        padding: 0.4rem;
-        font-family: 'Noto Sans', sans-serif;
+    padding: 0.4rem;
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: bolder;
+}
+
+/* Card links (View site / View on GitHub) */
+.projects-container a,
+.projects-containerDeux a {
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+
+.projects-container a:hover,
+.projects-containerDeux a:hover {
+    color: orange;
+}
+
+
+/* ===== RESPONSIVE ===== */
+
+/* Phones & small tablets (up to 767px): one centered column */
+@media (max-width: 767px) {
+
+    .projects-container,
+    .projects-containerDeux {
+        flex-direction: column;
+        align-items: center;
+        margin: auto;
+    }
+
+    .project-container p {
         font-size: 15px;
     }
 }
-
-
-/* 
-  ##Device = Low Resolution Tablets, Mobiles (Portrait)
-  ##Screen = B/w 481px to 767px
-*/
-@media (min-width: 481px) and (max-width: 767px) {
-    .projects-container{
-        display: flex;
-        flex-direction: column;
-    }
-
-    .projects-containerDeux{
-        display: flex; 
-        align-items: center;
-        justify-content: center;
-        margin-bottom: 3%;
-        margin: auto;
-        width: fit-content;
-        flex-direction: column;
-    }
-}
-
