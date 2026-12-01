@@ -1,7 +1,9 @@
+/* ===== CONTACT SECTION ===== */
 .contact {
     margin: auto;
     background: rgb(39 39 39);
-    height: 250px;
+    height: auto;
+    padding-bottom: 2rem;
 }
 
 .contact h2 {
@@ -12,16 +14,7 @@
     font-size: 1.7rem;
 }
 
-/* FOOTER */
-.footerCopy {
-    background: rgb(27 27 27);
-    color: white;
-    text-align: center;
-    font-family: 'Noto Sans', sans-serif;
-    padding: 16px;
-}
-
-
+/* Two columns: contact list + social icons */
 .footerComponents {
     display: grid;
     grid-template-columns: repeat(2, auto);
@@ -29,19 +22,24 @@
     margin-top: 1%;
 }
 
-.social div {
-    display: flex;
-    justify-content: space-around;
-}
-
-.social img {
-    height: 80px;
-}
-
 .component ul {
     color: #fff;
     font-family: 'Noto Sans', sans-serif;
+}
 
+.component li {
+    margin-top: 10px;
+}
+
+/* Contact list (phone, email, CV, Malt) */
+.pictFooter {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+}
+
+.pictFooter ul {
+    padding-inline-start: 30px;
 }
 
 .footerItem {
@@ -50,16 +48,13 @@
     text-decoration: none;
 }
 
+/* Orange line animation on hover */
 .spacerActive:hover .footerSpacer {
     background: orange;
     height: 3px;
     animation: spacing 500ms;
     max-width: 70px;
     border-radius: 5px;
-}
-
-.component li {
-    margin-top: 10px;
 }
 
 @keyframes spacing {
@@ -72,169 +67,59 @@
     }
 }
 
-.pictFooter {
-    display: grid;
-    grid-template-columns: auto auto;
+/* Social icons */
+.social div {
+    display: flex;
+    justify-content: space-around;
     align-items: center;
 }
 
-.pictFooter ul {
-    padding-inline-start: 30px;
-}
-
-.pictFooter img {
-    height: 150px;
+.social img {
+    height: 80px;
+    width: auto;
 }
 
 
-/* ALL RESPONSIVE */
+/* ===== FOOTER (copyright) ===== */
+.footerCopy {
+    background: rgb(27 27 27);
+    color: white;
+    text-align: center;
+    font-family: 'Noto Sans', sans-serif;
+    padding: 16px;
+}
 
-/* 
-  ##Device = Most of the Smartphones Mobiles (Portrait)
-  ##Screen = B/w 320px to 480px
-*/
-@media (min-width: 320px) and (max-width: 480px) {
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablets and phones (up to 1024px): one column, centered */
+@media (max-width: 1024px) {
     .footerComponents {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 
     .component li {
-            margin-top: 14px;
-            margin-bottom: 10px;
-    }
-        
-    .monProfil h2 {
-            margin-top: 10px;
-    }
-    .spacer{
-            margin-bottom: 5px;
+        margin-top: 14px;
+        margin-bottom: 10px;
     }
 
-    .contact h2 {
-            color: orange;
-            text-align: center;
-            padding-top: 1%;
-            font-family: 'Noto Sans', sans-serif;
-            font-size: 1.7rem;
-            padding-bottom: 10px;
+    .social div {
+        justify-content: center;
+        gap: 1.5rem;
     }
 
-    .contact {
-            margin: auto;
-            background: rgb(39 39 39);
-            height: 406px;
-    }
-
-    .footerCopy {
-            background: rgb(27 27 27);
-            color: white;
-            text-align: center;
-            font-family: 'Noto Sans', sans-serif;
-            padding: 17px;
-            font-size: larger;
+    .social img {
+        height: 60px;
     }
 }
 
-/* 
-  ##Device = Most of the Smartphones Mobiles (Landscape)
-  ##Screen = B/w 320px to 480px
-*/
-@media (min-width: 320px) and (max-width: 480px) and (orientation: landscape) {
-    .contact {
-            margin: auto;
-            background: rgb(39 39 39);
-            height: 406px;
-            margin-left: 30px;
-            margin-right: 30px;
-    }
-
-    .footerCopy {
-            background: rgb(27 27 27);
-            color: white;
-            text-align: center;
-            font-family: 'Noto Sans', sans-serif;
-            padding: 17px;
-            margin-left: 30px;
-            font-size: larger;
-            margin-right: 30px;
-    }
-}
-
-/* 
-  ##Device = Low Resolution Tablets, Mobiles (Portrait)
-  ##Screen = B/w 481px to 767px
-*/
-@media (min-width: 481px) and (max-width: 767px) {
-    .footerComponents {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-    
-        .component li {
-            margin-top: 14px;
-            margin-bottom: 10px;
-        }
-    
-        .contact {
-            margin: auto;
-            background: rgb(39 39 39);
-            height: 375px;
-        }
-    
-        .footerCopy {
-            background: rgb(27 27 27);
-            color: white;
-            text-align: center;
-            font-family: 'Noto Sans', sans-serif;
-            padding: 16px;
-            height: 24px;
-        }
-}
-
-
-/* 
-  ##Device = Tablets, Ipads (landscape)
-  ##Screen = B/w 768px to 1024px
-*/
-@media (min-width: 768px) and (max-width: 1024px) {
-    .footerComponents {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-    }
-
-        .component li {
-            margin-top: 14px;
-            margin-bottom: 10px;
-    }
-
-        .contact {
-            margin: auto;
-            background: rgb(39 39 39);
-            height: 363px;
-    }
-
-        .footerCopy {
-            background: rgb(27 27 27);
-            color: white;
-            text-align: center;
-            font-family: 'Noto Sans', sans-serif;
-            padding: 16px;
-            height: 24px;
-    } 
-/* Let the contact section grow with its content (all screens) */
-.contact {
-    height: auto;
-    padding-bottom: 2rem;
-}
-
-/* Phones & small tablets: smaller icons, clean footer */
+/* Phones & small tablets (up to 767px): smaller icons */
 @media (max-width: 767px) {
     .contact h2 {
         padding-top: 1.5rem;
+        padding-bottom: 10px;
     }
 
     .pictFooter ul {
@@ -242,7 +127,6 @@
     }
 
     .social div {
-        justify-content: center;
         flex-wrap: wrap;
         gap: 1.2rem;
         margin-top: 1rem;
@@ -250,12 +134,14 @@
 
     .social img {
         height: 48px;
-        width: auto;
     }
 
     .footerCopy {
-        height: auto;
         font-size: 0.95rem;
     }
-  }
+
+    /* Spacing in About section titles */
+    .monProfil h2 {
+        margin-top: 10px;
+    }
 }

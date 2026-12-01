@@ -1,38 +1,26 @@
-/* Navigation*/
+/* Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@600;800&family=Poppins&family=Ubuntu:wght@300;400&display=swap');
-
 
 /* Variables */
 :root {
-    --font-family: "Roboto", sans-serf;
-    --normal-font: 400;
-    --bold-font: 700;
-    --bolder-font: 900;
-    --bg-color: #fcfcfc;
-    --primary-color: #4756df;
-    --secondary-color: #ff7235;
     --primary-shadow: #8b8eaf;
     --secondary-shadow: #a17a69;
-    --bottom-margin: 0.5rem;
-    --bottom-margin-2: 1rem;
-    --line-height: 1.7rem;
-    --transition: 0.3s;
-    --color: white;
+}
+
+/* Prevent the page from moving left/right on phones */
+html,
+body {
+    overflow-x: hidden;
 }
 
 
-/* NAVBAR */
-.logo {
-    font-size:x-large;
-    font-weight: 500 bold;
-    font-family: 'Poppins', sans-serif;
-    color: white;
-    cursor: pointer;
-    text-decoration: none;
-}
-
-svg {
-    height: 40vw;
+/* ===== NAVBAR ===== */
+.header01 {
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: #f1f1f1;
 }
 
 nav {
@@ -49,15 +37,24 @@ nav {
     left: 0;
     z-index: 1;
     display: flex;
-    align-items: center;
+    align-items: normal;
     justify-content: space-between;
     padding: 0.5rem 3.5rem;
     box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
-    align-items: normal;
 }
 
+/* Navbar turns white after scrolling (set by scriptJQ.js) */
 .active {
     background-color: #fff;
+}
+
+.logo {
+    font-size: x-large;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
 }
 
 .navbar {
@@ -78,8 +75,7 @@ nav {
     color: #fff;
 }
 
-
-/* BURGER-MENU */
+/* Burger button (shown on phones in base.css) */
 .burger-menu {
     color: orange;
     font-size: 2rem;
@@ -89,20 +85,49 @@ nav {
     display: none;
 }
 
-.navbarblock p {
-    color: #fff;
-    font-family: 'Poppins', sans-serif;
-    display: flex;
+
+/* ===== HOME (hero) ===== */
+.home {
+    max-width: 80%;
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    height: calc(100vh - 65px);
     align-items: center;
+    justify-content: center;
+    margin: auto auto 65px;
 }
 
-p ion-icon {
-    color: #fff;
-    padding: 10px
+/* Orange blob */
+svg {
+    height: 40vw;
+}
+
+/* Name on the blob */
+.authorDev {
+    position: absolute;
+    top: 50%;
+    bottom: 0;
+    left: 11%;
+    z-index: 1;
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: bold;
+    font-size: 1.7rem;
+    color: rgb(255, 255, 255);
+}
+
+.blackName {
+    color: rgb(56, 56, 56);
+}
+
+/* Small orange line under titles */
+.spacer {
+    height: 4px;
+    width: 7%;
+    background-color: orange;
 }
 
 
-/* Blob background */
+/* ===== PROJECTS: decorative blobs ===== */
 .projectsImg {
     margin: auto;
     background: white;
@@ -119,361 +144,64 @@ p ion-icon {
     background-position: top left;
 }
 
-/* INDEX */
-.home {
-    max-width: 80%;
-    display: grid;
-    grid-template-columns: repeat(2, 50%);
-    height: calc(100vh - 65px);
-    align-items: center;
-    justify-content: center;
-    margin: auto auto 65px;
-}
 
-.spacer {
-    height: 4px;
-    width: 7%;
-    background-color: orange;
-}
-
-.aboutText p {
-    color: rgb(117, 117, 117);
-    padding-top: 3%;
-    line-height: 35px;
-    font-family: 'Ubuntu', sans-serif;
-    font-size: 1.4rem;
-}
-
-.authorDev {
-    position: absolute;
-    top: 50%;
-    bottom: 0;
-    left: 11%;
-    z-index: 1;
-    font-family: 'Noto Sans', sans-serif;
-    font-weight: bold;
-    font-size: 1.7rem;
-    color: rgb(255, 255, 255);
-}
-
-.toRealize{
-    padding: 5px;
-    width: 200px;
-    border-radius: 10px;
-    font-family: 'Poppins', sans-serif;
-    background-color: rgb(255, 220, 154);
-    border: none;
-    font-size: 1.1rem;
-    transition: 300ms ease;
-    cursor: pointer;
-}
-
-.toRealize:hover{
-    transition: 300ms ease;
-    background-color: orange;
-    color: white;
-    box-shadow: 1px 0px 10px 0px rgb(79 79 79);
-}
-
-.blackName{
-    color: rgb(56, 56, 56);
-}
-
-/* width */
+/* ===== SCROLLBAR ===== */
 ::-webkit-scrollbar {
     width: 10px;
-  }
-  
-/* Track */
-  ::-webkit-scrollbar-track {
+}
+
+::-webkit-scrollbar-track {
     background: #f1f1f1;
-  }
-  
-/* Handle */
-  ::-webkit-scrollbar-thumb {
+}
+
+::-webkit-scrollbar-thumb {
     background: #888;
-  }
-  
-/* Handle on hover */
-  ::-webkit-scrollbar-thumb:hover {
+}
+
+::-webkit-scrollbar-thumb:hover {
     background: #555;
-  }
-
-  /* Scroll test */
-.header01 {
-    position: fixed;
-    top: 0;
-    z-index: 1000;
-    width: 100%;
-    background-color: #f1f1f1;
 }
 
-/* The progress container (background) */
-/* .progress-container {
-    width: 100%;
-    height: 8px;
-    background: #ffffff;
-} */
 
-/* The progress bar (scroll indicator) */
-/* .progress-bar {
-    height: 8px;
-    background: rgb(219, 217, 212);
-    width: 0%;
-} */
+/* ===== RESPONSIVE ===== */
 
-/* ALL RESPONSIVE */
-
-/* 
-  ##Device = Most of the Smartphones Mobiles (Portrait)
-  ##Screen = B/w 320px to 480px
-*/
-@media (min-width: 320px) and (max-width: 480px) {
-
+/* Tablets (768px to 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
     .home {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 3%;
-            margin: auto;
-            width: fit-content;
-            flex-direction: row-reverse;
-            height: 100vh;
-        }
-    
-        .aboutText {
-            margin-top: -15rem;
-        }
-    
-        .aboutIllus h1 {
-            margin-top: 8rem;
-        }
-    
-        .name {
-            color: #383838;
-        }
-    
-        .toRealize {
-            padding: 5px;
-            width: 200px;
-            border-radius: 10px;
-            font-family: 'Poppins', sans-serif;
-            background-color: rgb(255, 220, 154);
-            border: none;
-            font-size: 1.1rem;
-            transition: 300ms ease;
-            cursor: pointer;
-            margin-left: 38px;
-        }
-
-        svg {
-            margin-top: 19rem;
-        }
-}
-
-
-/* 
-  ##Device = Most of the Smartphones Mobiles (Landscape)
-  ##Screen = B/w 320px to 480px
-*/
-
-@media (min-width: 320px) and (max-width: 480px) and (orientation: landscape) {
-
-    .home {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 3%;
-            margin: auto;
-            width: fit-content;
-            flex-direction: column;
-            height: 115vh;
-        }
-    
-        .aboutText {
-            margin-top: -22rem;
-        }
-    
-        .aboutIllus h1 {
-            margin-top: 2rem;
-        }
-    
-        .name {
-            color: #383838;
-        }
-    
-        .toRealize {
-            padding: 5px;
-            width: 200px;
-            border-radius: 10px;
-            font-family: 'Poppins', sans-serif;
-            background-color: rgb(255, 220, 154);
-            border: none;
-            font-size: 1.1rem;
-            transition: 300ms ease;
-            cursor: pointer;
-            margin-left: 38px;
-        }
-}
-
-
-/* 
-  ##Device = Low Resolution Tablets, Mobiles (Portrait)
-  ##Screen = B/w 481px to 767px
-*/
-@media (min-width: 481px) and (max-width: 767px) {
-    .home {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 3%;
-            margin: auto;
-            width: fit-content;
-            flex-direction: column;
-            height: 100vh;
-    }
-
-    .aboutText {
-            margin-top: -22rem;
-            
-    }
-    
-    .aboutIllus h1 {
-            margin-top: 3rem;
-    }
-
-    .name {
-            color: #383838;
-    }
-
-    .toRealize {
-            padding: 5px;
-            width: 200px;
-            border-radius: 10px;
-            font-family: 'Poppins', sans-serif;
-            background-color: rgb(255, 220, 154);
-            border: none;
-            font-size: 1.1rem;
-            transition: 300ms ease;
-            cursor: pointer;
-            margin-left: 45px;
-    }
-
-    .projectsImg {
-            margin: auto;
-            background: white;
-            background-image: url(/assets/img/blob.svg);
-            background-size: 29%;
-            background-repeat: no-repeat;
-            background-position: right;
-            margin-bottom: 1rem;
-    }
-
-    .navbarblock {
-            font-size: x-small;
-    }
-}
-
-
-/* 
-  ##Device = Low Resolution Tablets, Mobiles (Landscape)
-  ##Screen = B/w 481px to 767px
-*/
-@media (min-width: 481px) and (max-width: 767px) and (orientation: landscape) {
-    .name {
-            color: #383838;
-        }
-}
-
-
-/* 
-  ##Device = Tablets, Ipads (landscape)
-  ##Screen = B/w 768px to 1024px
-*/
-/* @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape){
-    .home {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin-bottom: 3%;
-        margin: auto;
         width: fit-content;
-        flex-direction: column;
-        height: 200vh;
+        height: 100vh;
+        margin: auto;
     }
-    
+
     .aboutIllus h1 {
         margin-top: -8rem;
         margin-left: 3rem;
     }
 
     .name {
-        font-size:32px;
+        font-size: 32px;
+        color: #383838;
     }
 
-    .toRealize {
-        padding: 5px;
-        width: 200px;
-        border-radius: 10px;
-        font-family: 'Poppins', sans-serif;
-        background-color: rgb(255, 220, 154);
-        border: none;
-        font-size: 1.1rem;
-        transition: 300ms ease;
-        cursor: pointer;
-        margin-left: 45px;
+    .aboutText {
+        margin-top: 4rem;
     }
-} */
+}
 
+/* Small tablets (481px to 767px): smaller menu text */
+@media (min-width: 481px) and (max-width: 767px) {
+    .navbarblock {
+        font-size: x-small;
+    }
+}
 
-/* 
-  ##Device = Tablets, Ipads (portrait)
-  ##Screen = B/w 768px to 1024px
-*/
-@media (min-width: 768px) and (max-width: 1024px) {
+/* Phones & small tablets (up to 767px): clean hero */
+@media (max-width: 767px) {
+    .navbarblock {
+        padding: 0.5rem 1.5rem;
+    }
 
     .home {
-            /* display: flex; */
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 3%;
-            margin: auto;
-            width: fit-content;
-            flex-direction: column;
-            height: 100vh;
-        }
-    
-        .aboutIllus h1 {
-            margin-top: -8rem;
-            margin-left: 3rem;
-        }
-    
-        .name {
-            font-size: 32px;
-            color: #383838;
-        }
-    
-        .toRealize {
-            padding: 5px;
-            width: 200px;
-            border-radius: 10px;
-            font-family: 'Poppins', sans-serif;
-            background-color: rgb(255, 220, 154);
-            border: none;
-            font-size: 1.1rem;
-            transition: 300ms ease;
-            cursor: pointer;
-            margin-left: 45px;
-        }
-
-        .aboutText {
-            margin-top: 4rem;
-        }
-
-/* ===== Phones & small tablets: clean hero ===== */
-@media (max-width: 767px) {
-
-    main .home {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -486,21 +214,20 @@ p ion-icon {
     }
 
     /* Blob + name: name centered on the blob */
-    main .aboutIllus {
+    .aboutIllus {
         position: relative;
         width: 100%;
         display: flex;
         justify-content: center;
     }
 
-    main .aboutIllus svg {
+    .aboutIllus svg {
         width: 80%;
         max-width: 300px;
         height: auto;
-        margin-top: 0;
     }
 
-    main .authorDev {
+    .authorDev {
         position: absolute;
         top: 0;
         bottom: 0;
@@ -510,12 +237,17 @@ p ion-icon {
         align-items: center;
         justify-content: center;
         text-align: center;
+        pointer-events: none;
     }
 
-    main .aboutIllus h1 {
+    .aboutIllus h1 {
         margin: 0;
         font-size: 2.2rem;
         line-height: 1.15;
+    }
+
+    .name {
+        color: #383838;
     }
 
     /* The three lines under the name */
@@ -529,7 +261,7 @@ p ion-icon {
         font-size: 1.25rem;
     }
 
-    main .home .spacer {
+    .spacer {
         width: 3rem;
         margin-top: 0.4rem;
     }
@@ -539,10 +271,4 @@ p ion-icon {
     .projectImgTop {
         background-image: none;
     }
-  }
 }
-
-
-
-
-

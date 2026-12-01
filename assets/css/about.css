@@ -1,3 +1,4 @@
+/* ===== ABOUT SECTION ===== */
 .aboutMe {
     height: auto;
     padding-bottom: 3rem;
@@ -5,6 +6,14 @@
     border-radius: 25% 10%;
     max-width: 80%;
     margin: auto auto 65px;
+}
+
+.aboutMe h1 {
+    color: whitesmoke;
+    text-align: center;
+    padding-top: 3%;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 1.7rem;
 }
 
 .sectionAbout {
@@ -18,14 +27,29 @@
     color: #d8caca;
 }
 
-.aboutMe h1 {
-    color: whitesmoke;
-    text-align: center;
-    padding-top: 3%;
-    font-family: 'Noto Sans', sans-serif;
-    font-size: 1.7rem;
+/* Photo */
+.myPic {
+    width: 340px;
+    height: 370px;
+    border-top-left-radius: 30%;
+    border-bottom-right-radius: 30%;
 }
 
+/* Text */
+.monProfil {
+    text-align: start;
+    font-family: 'Noto Sans', sans-serif;
+    padding: 40px;
+    max-width: 50rem;
+}
+
+.monProfil h2 {
+    color: rgb(242, 229, 229);
+    font-size: medium;
+}
+
+
+/* ===== HOME: the 3 lines next to the name ===== */
 .aboutText h2 {
     color: rgb(56, 56, 56);
     font-family: 'Noto Sans', sans-serif;
@@ -42,143 +66,31 @@
     color: orange;
 }
 
-/* ABOUT */
 
-.myPic {
-    margin-left: 0;
-    width: 340px;
-    height: 370px;
-    border-top-left-radius: 30%;
-    border-bottom-right-radius: 30%;
-}
+/* ===== RESPONSIVE ===== */
 
-.monProfil {
-    text-align: start;
-    font-family: 'Noto Sans', sans-serif;
-    padding: 40px;
-    max-width: 50rem;
-}
-
-.monProfil h2 {
-    color: rgb(242, 229, 229);
-    font-size:medium;
-}
-
-
-/* ALL RESPONSIVE */
-
-/* 
-  ##Device = Most of the Smartphones Mobiles (Portrait)
-  ##Screen = B/w 320px to 480px
-*/
-@media (min-width: 320px) and (max-width: 480px) {
-.sectionAbout {
-        display: flex;
-        flex-direction: column;
-    }
-
-.aboutMe {
-    height: fit-content;
-    background: rgb(56, 56, 56);
-    border-radius: 20px;
-    max-width: 100%;
-    margin: 20px;
-    }
-
-.myPic {
-        display: flex;
-        flex-direction: column;
-        margin-right: 3rem;
-        margin-top: 1rem;
-        width: 70%;
-        height: 70%;
-    }
-}
-
-
-/* 
-  ##Device = Most of the Smartphones Mobiles (Landscape)
-  ##Screen = B/w 320px to 480px
-*/
-@media (min-width: 320px) and (max-width: 480px) and (orientation: landscape) {
-.sectionAbout {
-        display: flex;
-        flex-direction: column;
-    }
-
-.aboutMe {
-        height: calc(255vh - 65px);
-        background: rgb(56, 56, 56);
-        border-radius: 50px;
-        margin-bottom: 2%;
-        max-width: 100%;
-        margin-left: 2rem;
-        margin-right: 30px;
-    }
-
-.myPic {
-        display: flex;
-        flex-direction: column;
-        margin-right: 3rem;
-        margin-top: 1rem;
-        width: 50%;
-        height: 70%;
-        margin-left: 7rem;
-    }
-}
-
-/* 
-  ##Device = Low Resolution Tablets, Mobiles (Portrait)
-  ##Screen = B/w 481px to 767px
-*/
-@media (min-width: 481px) and (max-width: 767px) {
-.aboutMe {
+/* Tablets (768px to 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .aboutMe {
         height: fit-content;
-        margin: auto;
-        background: rgb(56, 56, 56);
-        border-radius: 20px;
-        margin-bottom: 2%;
+        border-radius: 50px;
+        margin: auto auto 2%;
         max-width: 90%;
     }
-
-.sectionAbout {
-        display: flex;
-        flex-direction: column;
-    }
-
-.myPic {
-        display: flex;
-        flex-direction: column;
-        margin-right: 3rem;
-        margin-top: 1rem;
-        width: 50%;
-        height: 70%;
-        margin-left: 7rem;
-    }
 }
 
-/* 
-  ##Device = Tablets, Ipads (landscape)
-  ##Screen = B/w 768px to 1024px
-*/
-@media (min-width: 768px) and (max-width: 1024px) {
-.aboutMe {
-    height: fit-content;
-            margin: auto;
-            background: rgb(56, 56, 56);
-            border-radius: 50px;
-            margin-bottom: 2%;
-            max-width: 90%;
-    }
-
-/* Phones & small tablets: centered photo, no empty gap */
+/* Phones & small tablets (up to 767px): photo on top, centered, no empty gap */
 @media (max-width: 767px) {
     .aboutMe {
         height: auto;
+        border-radius: 20px;
+        max-width: 100%;
+        margin: 20px;
         padding-bottom: 1.5rem;
     }
 
     .sectionAbout {
+        flex-direction: column;
         gap: 0;
     }
 
@@ -198,5 +110,4 @@
     .monProfil {
         padding: 24px;
     }
-  }
 }
