@@ -1,0 +1,154 @@
+.project-container p {
+    font-weight: bolder;
+}
+
+h3 {
+    font-family: 'Ubuntu', sans-serif;
+    color: rgb(202, 141, 29);
+}
+
+.projectsUn h2 {
+    color: rgb(56, 56, 56);
+    text-align: center;
+    padding-top: 5%;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 1.7rem;
+    padding-bottom: 3%;
+}
+
+.projectsDeux h2 {
+    color: rgb(56, 56, 56);
+    text-align: center;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 1.7rem;
+    padding-bottom: 3%;
+}
+
+/* PROJETS */
+
+.projects-containerDeux a {
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+
+.projects-containerDeux a:hover {
+    color: orange;
+}
+
+.projects-container a:hover {
+    color: orange;
+}
+
+.projects-container a {
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+
+.project-pic {
+    width: 65%;
+    height: 60%;
+}
+
+.projects-container,
+.projects-containerDeux {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 70rem;
+    margin: 0 auto 3%;
+}
+
+.project-container {
+    text-align: center;
+    width: 21.875rem;
+    padding: 1rem;
+}
+
+.project-container p {
+    padding: 0.4rem;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+.project-card {
+    background-color: whitesmoke;
+    border-radius: 11px;
+    box-shadow: 0 3px 10px var(--primary-shadow);
+    padding: 20px;
+    margin: 10px;
+    width: 18rem;
+    height: 15rem;
+}
+
+
+/* ALL RESPONSIVE */
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Portrait)
+  ##Screen = B/w 320px to 480px
+*/
+@media (min-width: 320px) and (max-width: 480px) {
+.projects-container {
+        display: flex;
+        flex-direction: column;
+    }
+    
+.projects-containerDeux {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 3%;
+        margin: auto;
+        width: fit-content;
+        flex-direction: column;
+    }
+
+.projectsUn h2 {
+        color: rgb(56, 56, 56);
+        text-align: center;
+        padding-top: 5%;
+        font-family: 'Noto Sans', sans-serif;
+        font-size: 1.7rem;
+        padding-bottom: 3%;
+        margin-left: 30px;
+    }
+
+.projectsDeux h2 {
+        color: rgb(56, 56, 56);
+        text-align: center;
+        font-family: 'Noto Sans', sans-serif;
+        font-size: 1.7rem;
+        padding-bottom: 3%;
+        margin-left: 30px;
+    }
+
+.project-container p {
+        padding: 0.4rem;
+        font-family: 'Noto Sans', sans-serif;
+        font-size: 15px;
+    }
+}
+
+
+/* 
+  ##Device = Low Resolution Tablets, Mobiles (Portrait)
+  ##Screen = B/w 481px to 767px
+*/
+@media (min-width: 481px) and (max-width: 767px) {
+    .projects-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .projects-containerDeux{
+        display: flex; 
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 3%;
+        margin: auto;
+        width: fit-content;
+        flex-direction: column;
+    }
+}
+

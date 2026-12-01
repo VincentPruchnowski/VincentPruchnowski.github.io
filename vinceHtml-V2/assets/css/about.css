@@ -1,0 +1,173 @@
+.aboutMe {
+    height: auto;
+    padding-bottom: 3rem;
+    background: rgb(56, 56, 56);
+    border-radius: 25% 10%;
+    max-width: 80%;
+    margin: auto auto 65px;
+}
+
+.sectionAbout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.sectionAbout p {
+    color: #d8caca;
+}
+
+.aboutMe h1 {
+    color: whitesmoke;
+    text-align: center;
+    padding-top: 3%;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 1.7rem;
+}
+
+.aboutText h2 {
+    color: rgb(56, 56, 56);
+    font-family: 'Noto Sans', sans-serif;
+    padding-top: 10%;
+    font-weight: 800;
+}
+
+.aboutText h2 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.aboutText h2 a:hover {
+    color: orange;
+}
+
+/* ABOUT */
+
+.myPic {
+    margin-left: 0;
+    width: 340px;
+    height: 370px;
+    border-top-left-radius: 30%;
+    border-bottom-right-radius: 30%;
+}
+
+.monProfil {
+    text-align: start;
+    font-family: 'Noto Sans', sans-serif;
+    padding: 40px;
+    max-width: 50rem;
+}
+
+.monProfil h2 {
+    color: rgb(242, 229, 229);
+    font-size:medium;
+}
+
+
+/* ALL RESPONSIVE */
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Portrait)
+  ##Screen = B/w 320px to 480px
+*/
+@media (min-width: 320px) and (max-width: 480px) {
+.sectionAbout {
+        display: flex;
+        flex-direction: column;
+    }
+
+.aboutMe {
+    height: fit-content;
+    background: rgb(56, 56, 56);
+    border-radius: 20px;
+    max-width: 100%;
+    margin: 20px;
+    }
+
+.myPic {
+        display: flex;
+        flex-direction: column;
+        margin-right: 3rem;
+        margin-top: 1rem;
+        width: 70%;
+        height: 70%;
+    }
+}
+
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Landscape)
+  ##Screen = B/w 320px to 480px
+*/
+@media (min-width: 320px) and (max-width: 480px) and (orientation: landscape) {
+.sectionAbout {
+        display: flex;
+        flex-direction: column;
+    }
+
+.aboutMe {
+        height: calc(255vh - 65px);
+        background: rgb(56, 56, 56);
+        border-radius: 50px;
+        margin-bottom: 2%;
+        max-width: 100%;
+        margin-left: 2rem;
+        margin-right: 30px;
+    }
+
+.myPic {
+        display: flex;
+        flex-direction: column;
+        margin-right: 3rem;
+        margin-top: 1rem;
+        width: 50%;
+        height: 70%;
+        margin-left: 7rem;
+    }
+}
+
+/* 
+  ##Device = Low Resolution Tablets, Mobiles (Portrait)
+  ##Screen = B/w 481px to 767px
+*/
+@media (min-width: 481px) and (max-width: 767px) {
+.aboutMe {
+        height: fit-content;
+        margin: auto;
+        background: rgb(56, 56, 56);
+        border-radius: 20px;
+        margin-bottom: 2%;
+        max-width: 90%;
+    }
+
+.sectionAbout {
+        display: flex;
+        flex-direction: column;
+    }
+
+.myPic {
+        display: flex;
+        flex-direction: column;
+        margin-right: 3rem;
+        margin-top: 1rem;
+        width: 50%;
+        height: 70%;
+        margin-left: 7rem;
+    }
+}
+
+/* 
+  ##Device = Tablets, Ipads (landscape)
+  ##Screen = B/w 768px to 1024px
+*/
+@media (min-width: 768px) and (max-width: 1024px) {
+.aboutMe {
+    height: fit-content;
+            margin: auto;
+            background: rgb(56, 56, 56);
+            border-radius: 50px;
+            margin-bottom: 2%;
+            max-width: 90%;
+    }
+}

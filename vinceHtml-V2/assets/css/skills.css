@@ -1,0 +1,137 @@
+.competences {
+    height: auto;
+    padding-bottom: 4rem;
+    margin: auto;
+    background: rgb(56, 56, 56);
+}
+
+.competences h2 {
+    color: orange;
+    text-align: center;
+    padding-top: 3%;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 1.7rem;
+}
+
+/*  SKILLS Icones */
+.flex-container {
+    display: flex;
+    justify-content: center;
+}
+
+
+.skills {
+    max-width: 82rem;
+    margin: auto;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+
+.skill-header {
+    margin-bottom: 1rem;
+    margin-top: 8rem;
+    justify-content: center;
+}
+
+
+.skills-wrapper img {
+    padding: 1.25rem;
+}
+
+.icon {
+    width: 7.5rem;
+    height: 7.5rem;
+}
+
+.icon02 {
+    width: 8rem;
+    height: 8rem;
+}
+
+/* Cards */
+.icon-card {
+    background-color: #fff;
+    border-radius: 11px;
+    box-shadow: 0 3px 10px var(--secondary-shadow);
+    padding: 20px;
+    margin: 10px;
+}
+
+
+/* ALL RESPONSIVE */
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Portrait)
+  ##Screen = B/w 320px to 480px
+*/
+@media (min-width: 320px) and (max-width: 480px) {
+    .competences {
+        height: fit-content;
+        margin: 20px;
+        border-radius: 20px;
+}
+
+    .skills {
+        max-width: 68.75rem;
+        margin: auto;
+        text-align: center;
+        margin-top: 4rem;
+    }
+}
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Landscape)
+  ##Screen = B/w 320px to 480px
+*/
+@media (min-width: 320px) and (max-width: 480px) and (orientation: landscape) {
+    .competences {
+        height: fit-content;
+        margin-left: 30px;
+        margin-right: 30px;
+}
+
+    .skills {
+        max-width: 68.75rem;
+        margin: auto;
+        text-align: center;
+        margin-top: 4rem;
+    }
+}
+
+
+/* 
+  ##Device = Low Resolution Tablets, Mobiles (Portrait)
+  ##Screen = B/w 481px to 767px
+*/
+@media (min-width: 481px) and (max-width: 767px) {
+    .competences {
+        height: fit-content;
+        margin: auto;
+        background: rgb(56, 56, 56);
+        }
+}
+
+/* 
+  ##Device = Low Resolution Tablets, Mobiles (Landscape)
+  ##Screen = B/w 481px to 767px
+*/
+
+@media (min-width: 481px) and (max-width: 767px) and (orientation: landscape) {
+
+
+
+    
+}
+
+/* 
+  ##Device = Tablets, Ipads (landscape)
+  ##Screen = B/w 768px to 1024px
+*/
+@media (min-width: 768px) and (max-width: 1024px) {
+    .competences {
+        height: fit-content;
+        margin: auto;
+        background: rgb(56, 56, 56);
+    }
+}

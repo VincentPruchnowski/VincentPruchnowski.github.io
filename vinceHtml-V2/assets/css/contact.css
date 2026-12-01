@@ -1,0 +1,228 @@
+.contact {
+    margin: auto;
+    background: rgb(39 39 39);
+    height: 250px;
+}
+
+.contact h2 {
+    color: orange;
+    text-align: center;
+    padding-top: 1%;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 1.7rem;
+}
+
+/* FOOTER */
+.footerCopy {
+    background: rgb(27 27 27);
+    color: white;
+    text-align: center;
+    font-family: 'Noto Sans', sans-serif;
+    padding: 16px;
+}
+
+
+.footerComponents {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: space-around;
+    margin-top: 1%;
+}
+
+.social div {
+    display: flex;
+    justify-content: space-around;
+}
+
+.social img {
+    height: 80px;
+}
+
+.component ul {
+    color: #fff;
+    font-family: 'Noto Sans', sans-serif;
+
+}
+
+.footerItem {
+    font-family: 'Poppins', sans-serif;
+    color: rgb(104, 104, 104);
+    text-decoration: none;
+}
+
+.spacerActive:hover .footerSpacer {
+    background: orange;
+    height: 3px;
+    animation: spacing 500ms;
+    max-width: 70px;
+    border-radius: 5px;
+}
+
+.component li {
+    margin-top: 10px;
+}
+
+@keyframes spacing {
+    0% {
+        width: 0px;
+    }
+
+    100% {
+        width: 70px;
+    }
+}
+
+.pictFooter {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+}
+
+.pictFooter ul {
+    padding-inline-start: 30px;
+}
+
+.pictFooter img {
+    height: 150px;
+}
+
+
+/* ALL RESPONSIVE */
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Portrait)
+  ##Screen = B/w 320px to 480px
+*/
+@media (min-width: 320px) and (max-width: 480px) {
+    .footerComponents {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+    }
+
+    .component li {
+            margin-top: 14px;
+            margin-bottom: 10px;
+    }
+        
+    .monProfil h2 {
+            margin-top: 10px;
+    }
+    .spacer{
+            margin-bottom: 5px;
+    }
+
+    .contact h2 {
+            color: orange;
+            text-align: center;
+            padding-top: 1%;
+            font-family: 'Noto Sans', sans-serif;
+            font-size: 1.7rem;
+            padding-bottom: 10px;
+    }
+
+    .contact {
+            margin: auto;
+            background: rgb(39 39 39);
+            height: 406px;
+    }
+
+    .footerCopy {
+            background: rgb(27 27 27);
+            color: white;
+            text-align: center;
+            font-family: 'Noto Sans', sans-serif;
+            padding: 17px;
+            font-size: larger;
+    }
+}
+
+/* 
+  ##Device = Most of the Smartphones Mobiles (Landscape)
+  ##Screen = B/w 320px to 480px
+*/
+@media (min-width: 320px) and (max-width: 480px) and (orientation: landscape) {
+    .contact {
+            margin: auto;
+            background: rgb(39 39 39);
+            height: 406px;
+            margin-left: 30px;
+            margin-right: 30px;
+    }
+
+    .footerCopy {
+            background: rgb(27 27 27);
+            color: white;
+            text-align: center;
+            font-family: 'Noto Sans', sans-serif;
+            padding: 17px;
+            margin-left: 30px;
+            font-size: larger;
+            margin-right: 30px;
+    }
+}
+
+/* 
+  ##Device = Low Resolution Tablets, Mobiles (Portrait)
+  ##Screen = B/w 481px to 767px
+*/
+@media (min-width: 481px) and (max-width: 767px) {
+    .footerComponents {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    
+        .component li {
+            margin-top: 14px;
+            margin-bottom: 10px;
+        }
+    
+        .contact {
+            margin: auto;
+            background: rgb(39 39 39);
+            height: 375px;
+        }
+    
+        .footerCopy {
+            background: rgb(27 27 27);
+            color: white;
+            text-align: center;
+            font-family: 'Noto Sans', sans-serif;
+            padding: 16px;
+            height: 24px;
+        }
+}
+
+
+/* 
+  ##Device = Tablets, Ipads (landscape)
+  ##Screen = B/w 768px to 1024px
+*/
+@media (min-width: 768px) and (max-width: 1024px) {
+    .footerComponents {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+    }
+
+        .component li {
+            margin-top: 14px;
+            margin-bottom: 10px;
+    }
+
+        .contact {
+            margin: auto;
+            background: rgb(39 39 39);
+            height: 363px;
+    }
+
+        .footerCopy {
+            background: rgb(27 27 27);
+            color: white;
+            text-align: center;
+            font-family: 'Noto Sans', sans-serif;
+            padding: 16px;
+            height: 24px;
+    } 
+}
