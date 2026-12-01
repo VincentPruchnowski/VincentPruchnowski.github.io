@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
   navlinks.forEach((navlink) => {
     navlink.style.color = "#fff";
   });
-  if (window.outerWidth < 480) {
+  if (window.innerWidth < 480) {
     navlinks.forEach((navlink) => {
       navlink.style.color = "#000";
     });
@@ -50,7 +50,7 @@ $("a").hover(
     if ($(this).hasClass("nav-link")) {
       const color = $(".header").hasClass("active")
         ? "#000"
-        : window.outerWidth < 480
+        : window.innerWidth < 480
           ? "#000"
           : "#fff";
       $(this).css("color", color);

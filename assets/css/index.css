@@ -469,7 +469,78 @@ p ion-icon {
         .aboutText {
             margin-top: 4rem;
         }
+
+/* ===== Phones & small tablets: clean hero ===== */
+@media (max-width: 767px) {
+
+    main .home {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        height: auto;
+        max-width: 90%;
+        width: auto;
+        margin: 0 auto;
+        padding: 100px 0 2rem;
     }
+
+    /* Blob + name: name centered on the blob */
+    main .aboutIllus {
+        position: relative;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    main .aboutIllus svg {
+        width: 80%;
+        max-width: 300px;
+        height: auto;
+        margin-top: 0;
+    }
+
+    main .authorDev {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    main .aboutIllus h1 {
+        margin: 0;
+        font-size: 2.2rem;
+        line-height: 1.15;
+    }
+
+    /* The three lines under the name */
+    main .home .aboutText {
+        margin-top: 1.5rem;
+        width: 100%;
+    }
+
+    main .home .aboutText h2 {
+        padding-top: 1.2rem;
+        font-size: 1.25rem;
+    }
+
+    main .home .spacer {
+        width: 3rem;
+        margin-top: 0.4rem;
+    }
+
+    /* Hide decorative blobs behind the project titles */
+    .projectsImg,
+    .projectImgTop {
+        background-image: none;
+    }
+  }
+}
 
 
 

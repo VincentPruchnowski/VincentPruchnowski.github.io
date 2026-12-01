@@ -118,10 +118,6 @@
 */
 
 @media (min-width: 481px) and (max-width: 767px) and (orientation: landscape) {
-
-
-
-    
 }
 
 /* 
@@ -133,5 +129,35 @@
         height: fit-content;
         margin: auto;
         background: rgb(56, 56, 56);
+    }
+}
+
+/* 
+  ##Device = Tablets, Ipads (landscape)
+  ##Screen = B/w 768px to 1024px
+*/
+@media (min-width: 768px) and (max-width: 1024px) {
+    .competences {
+        height: fit-content;
+        margin: auto;
+        background: rgb(56, 56, 56);
+    }
+}
+
+/* Phones & small tablets: smaller logos, more per row */
+@media (max-width: 767px) {
+    .icon {
+        width: 4.5rem;
+        height: 4.5rem;
+    }
+
+    .skills-wrapper img,
+    .icon-card {
+        padding: 12px;
+        margin: 6px;
+    }
+
+    .skills {
+        margin-top: 2rem;
     }
 }

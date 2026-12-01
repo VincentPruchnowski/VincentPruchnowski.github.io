@@ -225,4 +225,37 @@
             padding: 16px;
             height: 24px;
     } 
+/* Let the contact section grow with its content (all screens) */
+.contact {
+    height: auto;
+    padding-bottom: 2rem;
+}
+
+/* Phones & small tablets: smaller icons, clean footer */
+@media (max-width: 767px) {
+    .contact h2 {
+        padding-top: 1.5rem;
+    }
+
+    .pictFooter ul {
+        padding: 0 1.5rem;
+    }
+
+    .social div {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1.2rem;
+        margin-top: 1rem;
+    }
+
+    .social img {
+        height: 48px;
+        width: auto;
+    }
+
+    .footerCopy {
+        height: auto;
+        font-size: 0.95rem;
+    }
+  }
 }

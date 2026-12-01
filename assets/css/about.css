@@ -170,4 +170,33 @@
             margin-bottom: 2%;
             max-width: 90%;
     }
+
+/* Phones & small tablets: centered photo, no empty gap */
+@media (max-width: 767px) {
+    .aboutMe {
+        height: auto;
+        padding-bottom: 1.5rem;
+    }
+
+    .sectionAbout {
+        gap: 0;
+    }
+
+    .myPicture {
+        width: 100%;
+        text-align: center;
+    }
+
+    .myPic {
+        display: inline-block;
+        width: 80%;
+        max-width: 340px;
+        height: auto;
+        margin: 1.5rem 0 0;
+    }
+
+    .monProfil {
+        padding: 24px;
+    }
+  }
 }
