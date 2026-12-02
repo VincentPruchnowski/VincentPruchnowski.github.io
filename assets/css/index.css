@@ -97,22 +97,44 @@ nav {
     margin: auto auto 65px;
 }
 
+/* Blob + name container */
+.aboutIllus {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
 /* Orange blob */
 svg {
     height: 40vw;
 }
 
-/* Name on the blob */
+/* Name: centered on the blob, on two lines */
 .authorDev {
     position: absolute;
-    top: 50%;
+    top: 0;
     bottom: 0;
-    left: 11%;
+    left: 0;
+    right: 0;
     z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    pointer-events: none;
     font-family: 'Noto Sans', sans-serif;
     font-weight: bold;
-    font-size: 1.7rem;
     color: rgb(255, 255, 255);
+}
+
+.authorDev h1 {
+    font-size: clamp(2rem, 3.5vw, 3.4rem);
+    line-height: 1.1;
+}
+
+.blackName,
+.name {
+    display: block;
 }
 
 .blackName {
@@ -173,13 +195,7 @@ svg {
         margin: auto;
     }
 
-    .aboutIllus h1 {
-        margin-top: -8rem;
-        margin-left: 3rem;
-    }
-
     .name {
-        font-size: 32px;
         color: #383838;
     }
 
@@ -213,12 +229,8 @@ svg {
         padding: 100px 0 2rem;
     }
 
-    /* Blob + name: name centered on the blob */
     .aboutIllus {
-        position: relative;
         width: 100%;
-        display: flex;
-        justify-content: center;
     }
 
     .aboutIllus svg {
@@ -227,20 +239,7 @@ svg {
         height: auto;
     }
 
-    .authorDev {
-        position: absolute;
-        top: 0;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        pointer-events: none;
-    }
-
-    .aboutIllus h1 {
+    .authorDev h1 {
         margin: 0;
         font-size: 2.2rem;
         line-height: 1.15;

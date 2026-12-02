@@ -1,7 +1,7 @@
 /* ===== ABOUT SECTION ===== */
 .aboutMe {
     height: auto;
-    padding-bottom: 3rem;
+    padding: 0 4rem 6rem;
     background: rgb(56, 56, 56);
     border-radius: 25% 10%;
     max-width: 80%;
@@ -20,7 +20,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 2rem;
+    gap: 3rem;
 }
 
 .sectionAbout p {
@@ -28,6 +28,10 @@
 }
 
 /* Photo */
+.myPicture {
+    flex-shrink: 0;
+}
+
 .myPic {
     width: 340px;
     height: 370px;
@@ -39,7 +43,7 @@
 .monProfil {
     text-align: start;
     font-family: 'Noto Sans', sans-serif;
-    padding: 40px;
+    padding: 40px 0;
     max-width: 50rem;
 }
 
@@ -74,8 +78,13 @@
     .aboutMe {
         height: fit-content;
         border-radius: 50px;
+        padding: 0 2rem 3rem;
         margin: auto auto 2%;
         max-width: 90%;
+    }
+
+    .sectionAbout {
+        gap: 2rem;
     }
 }
 
@@ -86,7 +95,7 @@
         border-radius: 20px;
         max-width: 100%;
         margin: 20px;
-        padding-bottom: 1.5rem;
+        padding: 0 0 1.5rem;
     }
 
     .sectionAbout {
